@@ -1,0 +1,5 @@
+
+OO de fato: Encapsulamento de estado e comportamento ("Diga, não pergunte", sem classes anêmicas) e polimorfismo com despacho dinâmico na verificação das restrições de horário e teto de carga horária sem uso de instanceof ou switch por tipo.
+Funcional de empréstimo: Uso de Java Streams (stream().filter().map().collect()) e lambdas para filtragem e transformação de coleções nas perguntas 2 e 3.
+3.4 Impacto das Restrições da Seção 4 na Verbosidade Imperativa
+Reescrevendo a rotina de filtragem e ordenação de bloqueadas em Python com recursos idiomáticos proibidos na Seção 4 (set, compreensão de lista, all, sorted), o trecho cai de [X] linhas para [Y] linhas. Isso demonstra que parte relevante da verbosidade de SolucaoIM.py decorreu da restrição pedagógica do enunciado, e não de uma limitação intrínseca do paradigma imperativo.
