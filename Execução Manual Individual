@@ -1,0 +1,10 @@
+
+# Imperativa (Python)
+python3 imperativa/SolucaoIM.py dados/matriz.json dados/oferta.json dados/historico.json
+
+# Funcional (Node.js)
+node funcional/SolucaoFU.js dados/matriz.json dados/oferta.json dados/historico.json
+
+# Orientada a Objetos (Java)
+javac oo/SolucaoOO.java
+java -cp oo SolucaoOO dados/matriz.json dados/oferta.json dados/historico.json
