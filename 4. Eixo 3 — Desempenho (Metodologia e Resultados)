@@ -4,3 +4,42 @@ Hardware / SO: [Ex.: Acer Nitro AN515-57, Zorin OS, CPU/RAM]
 Runtimes: Python [versão], Node.js [versão], OpenJDK [versão]
 Variáveis de confusão isoladas: O regime frio mede principalmente o custo de inicialização de cada runtime (interpretador CPython, engine V8 no Node.js e inicialização da JVM). O regime quente (1.000 iterações internas descartando aquecimento) permite ao JIT da JVM (HotSpot) e do V8 otimizar os laços críticos, enquanto o CPython permanece interpretado.
 Análise assintótica: As perguntas 1, 2 e 3 possuem complexidade polinomial/linear no tamanho da matriz e da oferta, ao passo que a pergunta 4 é exponencial O(2^n) no número de disciplinas liberadas da oferta. Por isso, a matriz ampliada escala para 200 disciplinas mantendo a oferta limitada a no máximo 16 disciplinas.
+
+
+
+4.2 Regime 1 — Ponta a Ponta / Frio (20+ Execuções Externas, em ms)
+Cenário
+Imperativa (Python) — Mediana / Mín / IQR
+Funcional (Node.js) — Mediana / Mín / IQR
+OO (Java) — Mediana / Mín / IQR
+Caso 1 (Padrão, 15 disc.)
+ [med] / [min] / [iqr]
+ [med] / [min] / [iqr]
+ [med] / [min] / [iqr]
+Caso 2 (Ciclo)
+ [med] / [min] / [iqr]
+ [med] / [min] / [iqr]
+ [med] / [min] / [iqr]
+Matriz Ampliada (200 disc., oferta 16)
+ [med] / [min] / [iqr]
+ [med] / [min] / [iqr]
+ [med] / [min] / [iqr]
+
+4.3 Regime 2 — Em Regime / Quente (1.000 Iterações Internas, Descartando Aquecimento, em ms)
+Cenário
+Imperativa (Python) — Mediana / Mín / IQR
+Funcional (Node.js) — Mediana / Mín / IQR
+OO (Java) — Mediana / Mín / IQR
+Caso 1 (Padrão, 15 disc.)
+[med] / [min] / [iqr]
+[med] / [min] / [iqr]
+[med] / [min] / [iqr]
+Matriz Ampliada (200 disc., oferta 16)
+[med] / [min] / [iqr]
+[med] / [min] / [iqr]
+[med] / [min] / [iqr]
+
+4.4 Mecanismos do Paradigma que Explicam as Diferenças
+Alocação vs. Mutação: Na versão funcional (SolucaoFU.js), a imutabilidade na busca combinatória da pergunta 4 cria novos arrays/estruturas a cada ramo da recursão, aumentando pressão sobre o Garbage Collector em comparação com o backtracking in-place da versão imperativa.
+Despacho dinâmico e objetos: Na versão OO (SolucaoOO.java), a criação de objetos de domínio e chamadas polimórficas adiciona indireção frente a estruturas primitivas, mas é amplamente compensada em regime quente pela compilação JIT da JVM.
+
