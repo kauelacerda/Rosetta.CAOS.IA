@@ -8,3 +8,8 @@ node funcional/SolucaoFU.js dados/matriz.json dados/oferta.json dados/historico.
 # Orientada a Objetos (Java)
 javac oo/SolucaoOO.java
 java -cp oo SolucaoOO dados/matriz.json dados/oferta.json dados/historico.json
+
+
+Benchmarks e Matriz Ampliada
+python3 medicao/gerar_matriz_ampliada.py
+python3 medicao/benchmark.py
