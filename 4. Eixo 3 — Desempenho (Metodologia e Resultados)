@@ -1,0 +1,6 @@
+
+4.1 Ambiente de Execução e Variáveis de Confusão
+Hardware / SO: [Ex.: Acer Nitro AN515-57, Zorin OS, CPU/RAM]
+Runtimes: Python [versão], Node.js [versão], OpenJDK [versão]
+Variáveis de confusão isoladas: O regime frio mede principalmente o custo de inicialização de cada runtime (interpretador CPython, engine V8 no Node.js e inicialização da JVM). O regime quente (1.000 iterações internas descartando aquecimento) permite ao JIT da JVM (HotSpot) e do V8 otimizar os laços críticos, enquanto o CPython permanece interpretado.
+Análise assintótica: As perguntas 1, 2 e 3 possuem complexidade polinomial/linear no tamanho da matriz e da oferta, ao passo que a pergunta 4 é exponencial O(2^n) no número de disciplinas liberadas da oferta. Por isso, a matriz ampliada escala para 200 disciplinas mantendo a oferta limitada a no máximo 16 disciplinas.
