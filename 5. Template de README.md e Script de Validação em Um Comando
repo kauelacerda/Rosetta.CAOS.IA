@@ -1,0 +1,23 @@
+
+Substitua o README.md atual (109 bytes) pelo conteúdo completo abaixo (incorporando as instruções de LEIA-ME.md) e adicione o script testar_tudo.sh na raiz.
+5.1 Conteúdo para README.md
+# T2 — Rosetta de Paradigmas (CC0114 — UNIFAP 2026.2)
+
+Implementação do problema **"O que eu posso cursar?"** em três paradigmas distintos (Imperativo, Funcional e Orientado a Objetos), acompanhada de auditoria de código gerado por IA e análise comparativa de legibilidade, expressividade e desempenho.
+
+## Integrantes do Trio
+* <span type="placeholder" placeholder-type="person"></span> — Imperativa (`imperativa/SolucaoIM.py`)
+* <span type="placeholder" placeholder-type="person"></span> — Funcional (`funcional/SolucaoFU.js`)
+* <span type="placeholder" placeholder-type="person"></span> — Orientada a Objetos (`oo/SolucaoOO.java`)
+
+## Pré-requisitos
+* Python 3.10+
+* Node.js 18+
+* JDK 17+ (`javac` e `java`)
+
+## Como Rodar Tudo com Um Único Comando
+Na raiz do repositório, execute:
+```bash
+bash testar_tudo.sh
+
+O script compila a versão Java, executa as três implementações sobre os cinco cenários da pasta dados/ e compara cada JSON emitido com dados/saidas_esperadas.json.
