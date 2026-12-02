@@ -1,0 +1,16 @@
+Estrutura Final Esperada
+README.md (instruções completas de reprodução + comando único de teste)
+ANALISE.md (análise comparativa dos três eixos, autoria/revisão e conclusão de até meia página)
+AUDITORIA.md (já presente — revisar se cada defeito responde "qual verificador pegaria mais barato")
+USO-DE-IA.md (renomeado a partir de USO.IA)
+Makefile ou testar_tudo.sh (executa as 3 versões nos 5 casos e compara com saidas_esperadas.json)
+dados/ (intacto, com os 8 arquivos JSON originais)
+imperativa/ (renomeado a partir de imperativo/, contendo SolucaoIM.py)
+funcional/ (contendo SolucaoFU.js)
+oo/ (contendo SolucaoOO.java)
+gerada-por-ia/
+PROMPT.md
+RESPOSTA-ORIGINAL/ (código intacto gerado pelo assistente)
+medicao/
+gerar_matriz_ampliada.py
+benchmark.py
